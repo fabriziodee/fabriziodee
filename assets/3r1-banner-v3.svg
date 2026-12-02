@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title desc">
+<title id="title">3r1 — Graphics Engineering</title><desc id="desc">Independent Apple Silicon research and development</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08111f"/><stop offset="1" stop-color="#123a66"/></linearGradient><linearGradient id="wave"><stop stop-color="#1865b9"/><stop offset="1" stop-color="#43b6ff"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#83b9ff" stroke-opacity=".09"/></pattern></defs>
+<rect width="1000" height="250" rx="14" fill="url(#bg)"/><rect width="1000" height="250" rx="14" fill="url(#grid)"/>
+<g fill="none" stroke="#58a6ff" stroke-opacity=".24"><path d="M0 64H120L180 124H270M1000 35H910L845 100H760M0 157H90L125 192H220M1000 150H900L860 190H780"/><circle cx="270" cy="124" r="4"/><circle cx="760" cy="100" r="4"/></g>
+<g text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><text x="500" y="95" font-size="76" font-weight="700" letter-spacing="9" fill="#ffffff">3r1</text><text x="500" y="136" font-size="25" font-weight="600" fill="#e2efff">Graphics Engineering &amp; Apple Silicon</text><text x="500" y="165" font-size="16" letter-spacing="2" fill="#a5cbef">ARM64  /  METAL  /  GPU PERFORMANCE</text><text x="500" y="193" font-size="14" fill="#b8d5ef">Independent research &amp; development</text></g>
+<path d="M0 227Q170 200 330 225T660 225T1000 217V236Q1000 250 986 250H14Q0 250 0 236Z" fill="url(#wave)" opacity=".8"/>
+</svg>

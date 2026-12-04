@@ -31,7 +31,7 @@ GPU execution · Zero-copy resources · Shader and command pipelines · CPU/GPU 
 
 ---
 
-### [3r1 Graphics macOS](https://github.com/fabriziodee/3r1-Graphics-macOS)
+### [3r1 MetalBridge](https://github.com/fabriziodee/3r1-MetalBridge)
 
 **Graphics compatibility and performance research** — experimental VIctory, Wine and D3DMetal integration for Apple Silicon.
 

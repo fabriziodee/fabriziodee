@@ -90,6 +90,16 @@ Reproducible benchmarks, evidence-based performance improvements, transparent te
 
 Technical discussions, bug reports and meaningful contributions are welcome. These projects are independent, experimental research, not official game ports or affiliated with game publishers.
 
+## Support Development
+
+If you appreciate our work on Metal graphics engineering, Apple Silicon optimization and open-source research, consider supporting our development.
+
+Your support helps fund hardware testing, performance research and continued development.
+
+[![Support via PayPal](https://img.shields.io/badge/Support%20via-PayPal-0070BA?style=flat-square&logo=paypal&logoColor=white)](https://paypal.me/fabri115i)
+
+All contributions are voluntary and greatly appreciated.
+
 ---
 
 <p align="center"><strong>3r1 — Independent Graphics Research</strong></p>

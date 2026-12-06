@@ -12,6 +12,7 @@
   <a href="https://github.com/fabriziodee?tab=followers"><img src="https://img.shields.io/github/followers/fabriziodee?style=flat-square&amp;logo=github&amp;color=0969da" alt="GitHub followers"/></a>
   <a href="https://github.com/fabriziodee?tab=repositories"><img src="https://img.shields.io/github/stars/fabriziodee?style=flat-square&amp;logo=github&amp;color=0969da" alt="GitHub stars"/></a>
   <img src="https://komarev.com/ghpvc/?username=fabriziodee&amp;color=0969da&amp;style=flat-square&amp;label=Profile+views" alt="Profile views"/>
+  <a href="https://paypal.me/fabri115i"><img src="https://img.shields.io/badge/Support%20via-PayPal-0070BA?style=flat-square&amp;logo=paypal&amp;logoColor=white" alt="Support via PayPal"/></a>
 </p>
 
 Independent developer researching graphics execution, GPU performance and unified memory on macOS, with a focus on native rendering and compatibility layers.
